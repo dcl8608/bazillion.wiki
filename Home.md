@@ -1,1 +1,1 @@
-Welcome to the bazillion wiki!
+[资料](定格局歌)
